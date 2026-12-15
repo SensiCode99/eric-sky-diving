@@ -1,3 +1,7 @@
+![Eric Sky Diving](assets/banner.svg)
+
+**▶ [Play free](https://games.sensicode99.com/eric-sky-diving/)** · 📱 Mobile ready · [All SensiCode99 games](https://games.sensicode99.com)
+
 # Eric Sky Diving 🪂
 
 **15,000 feet. One rain cloud. No problem.** A freefall game modeled on the real jump — skydiver Eric's 15,000 ft dive straight through a rain cloud, altimeter in hand. The real video is embedded right on the game's start screen.
