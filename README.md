@@ -30,3 +30,7 @@
 A [SensiCode99](https://sensicode99.com) game. Single-file HTML/CSS/JS with a generative WebAudio soundtrack — a sparse euphoric pad under a wind layer that rises with your fall speed, and a canopy snap into sudden quiet when you deploy. The jump video is shown through YouTube's official embed; nothing is downloaded or re-hosted. Scores post to the shared [leaderboards](https://games.sensicode99.com/leaderboards.html).
 
 *Eric's jump: https://www.youtube.com/watch?v=dirMQhlxAa0*
+
+## License
+
+MIT. Copyright (c) 2026 SensiCode99.
