@@ -1433,13 +1433,13 @@ if (typeof module !== 'undefined' && module.exports) {
     W, H, PLAYER_Y, EXIT_ALT, FALL_BASE, FALL_SPREAD, FALL_TUCK,
     CLOUD_TOP, CLOUD_BOT, ZONE_LO, ZONE_HI, HARD_DECK,
     RING_PTS, CLOUD_PTS, RING_TOL, SCORE_CAP,
-    gradeDeploy, resetJump, startJump, deploy, update, setMove, score,
+    gradeDeploy, resetJump, startJump, deploy, update, setMove, score, inputFall,
     roughLanding, touchDown,
     get state() {
       return {
         gameState, paused, alt, px, scorePts, ringsHit, ringsSeen,
         cloudBonus, deployInfo, landPts, endKind, inCloud, best, dzX,
-        playSeconds, rings
+        playSeconds, rings, upHeld, downHeld
       };
     }
   };
