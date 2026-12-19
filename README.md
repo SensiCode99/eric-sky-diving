@@ -20,7 +20,7 @@
 | Action | Desktop | Mobile |
 |---|---|---|
 | Steer | ← / → or A / D | Drag — Eric follows your finger |
-| Spread / tuck | ↑ / ↓ or W / S | — |
+| Spread / tuck | ↑ / ↓ or W / S | Hold the SPREAD / TUCK buttons |
 | Deploy parachute | SPACE | Big DEPLOY button |
 | Pause | P | Pause button |
 | Mute | M | 🔊 button |
